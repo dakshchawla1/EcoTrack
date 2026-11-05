@@ -1,44 +1,53 @@
 /* ==========================================================================
-   EcoTrack Theme - Seamless, Merged Background & Boxes Design
-   100% same color for boxes and background. No boxes, no shadows, no underlines.
-   Clear, open, easy-to-understand layout with Light & Dark mode.
+   EcoTrack Theme — Carbon Footprint Colour Edition
+   Forest-green primary palette, clean editorial layout.
+   Seamless cards & background. Light & Dark mode.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   THEME VARIABLES (Boxes & Background merged into 100% identical color)
+   THEME VARIABLES
    -------------------------------------------------------------------------- */
 :root {
-    /* Light Mode - Pure White Seamless Canvas */
-    --bg-canvas: #ffffff;
-    --bg-surface: #ffffff;
-    --bg-surface-subtle: #f5f5f7;
-    --bg-surface-muted: #e8e8ed;
+    /* Light Mode — Soft Warm Canvas with Forest Green Accents */
+    --bg-canvas: #f6f9f4;
+    --bg-surface: #f6f9f4;
+    --bg-surface-subtle: #ebf1e8;
+    --bg-surface-muted: #d8e6d2;
 
-    --border-color: transparent;
-    --border-subtle: #f0f0f2;
-    --border-default: transparent;
-    --border-hover: transparent;
+    --border-color: #c8d9c2;
+    --border-subtle: #d4e2ce;
+    --border-default: #c8d9c2;
+    --border-hover: #a8c4a0;
 
-    --text-primary: #111111;
-    --text-secondary: #444444;
-    --text-muted: #777777;
-    --text-faint: #999999;
+    --text-primary: #162418;
+    --text-secondary: #34503a;
+    --text-muted: #617a67;
+    --text-faint: #8fa896;
     --text-inverse: #ffffff;
 
-    --btn-bg: #111111;
+    /* Primary CTA — Deep Forest Green */
+    --btn-bg: #1c5c32;
     --btn-text: #ffffff;
     --btn-border: transparent;
 
-    --btn-sec-bg: #f5f5f7;
-    --btn-sec-text: #111111;
+    /* Secondary Button */
+    --btn-sec-bg: #ebf1e8;
+    --btn-sec-text: #162418;
     --btn-sec-border: transparent;
 
-    --brand-primary: #111111;
-    --brand-primary-hover: #333333;
-    --brand-tint: #f5f5f7;
-    --brand-tint-strong: #e8e8ed;
-    --brand-border: transparent;
-    --brand-accent: #111111;
+    /* Brand colours */
+    --brand-primary: #1c5c32;
+    --brand-primary-hover: #174d29;
+    --brand-tint: #ebf1e8;
+    --brand-tint-strong: #d8e6d2;
+    --brand-border: #a8c4a0;
+    --brand-accent: #2a8050;
+
+    /* Semantic accent colours */
+    --color-good: #2a8050;       /* low emissions / green */
+    --color-warn: #b87320;       /* medium emissions / amber */
+    --color-bad:  #c43030;       /* high emissions / red */
+    --color-info: #2a607a;       /* info / teal */
 
     --card-shadow: none;
     --card-shadow-hover: none;
@@ -57,39 +66,48 @@
 }
 
 /* --------------------------------------------------------------------------
-   DARK MODE - Pure Black Seamless Canvas
+   DARK MODE — Deep Forest Canvas with Bright Green Accents
    -------------------------------------------------------------------------- */
 html.dark-mode {
-    --bg-canvas: #000000;
-    --bg-surface: #000000;
-    --bg-surface-subtle: #141414;
-    --bg-surface-muted: #222222;
+    --bg-canvas: #0c1a0f;
+    --bg-surface: #0c1a0f;
+    --bg-surface-subtle: #152018;
+    --bg-surface-muted: #1e3023;
 
-    --border-color: transparent;
-    --border-subtle: #1e1e1e;
-    --border-default: transparent;
-    --border-hover: transparent;
+    --border-color: #253d2b;
+    --border-subtle: #1f3427;
+    --border-default: #253d2b;
+    --border-hover: #3a5c43;
 
-    --text-primary: #ffffff;
-    --text-secondary: #cccccc;
-    --text-muted: #888888;
-    --text-faint: #666666;
-    --text-inverse: #000000;
+    --text-primary: #e2f0e5;
+    --text-secondary: #9dbfa5;
+    --text-muted: #618a6b;
+    --text-faint: #415e49;
+    --text-inverse: #0c1a0f;
 
-    --btn-bg: #ffffff;
-    --btn-text: #000000;
+    /* Primary CTA — Bright Forest Green */
+    --btn-bg: #2a8050;
+    --btn-text: #ffffff;
     --btn-border: transparent;
 
-    --btn-sec-bg: #181818;
-    --btn-sec-text: #ffffff;
+    /* Secondary Button */
+    --btn-sec-bg: #152018;
+    --btn-sec-text: #e2f0e5;
     --btn-sec-border: transparent;
 
-    --brand-primary: #ffffff;
-    --brand-primary-hover: #dddddd;
-    --brand-tint: #141414;
-    --brand-tint-strong: #222222;
-    --brand-border: transparent;
-    --brand-accent: #ffffff;
+    /* Brand colours */
+    --brand-primary: #2a8050;
+    --brand-primary-hover: #35a063;
+    --brand-tint: #152018;
+    --brand-tint-strong: #1e3023;
+    --brand-border: #3a5c43;
+    --brand-accent: #3daa6a;
+
+    /* Semantic accent colours */
+    --color-good: #3daa6a;
+    --color-warn: #d4903a;
+    --color-bad:  #e05050;
+    --color-info: #3a8aaa;
 
     --card-shadow: none;
     --card-shadow-hover: none;
@@ -171,7 +189,7 @@ button, input, select, textarea {
 .logo {
     font-size: 22px;
     font-weight: 850;
-    color: var(--text-primary);
+    color: var(--brand-primary);
     letter-spacing: -0.03em;
     text-decoration: none !important;
 }
@@ -200,8 +218,8 @@ button, input, select, textarea {
 }
 
 .nav-links a.active {
-    color: var(--text-primary);
-    background-color: var(--bg-surface-subtle);
+    color: var(--brand-primary);
+    background-color: var(--brand-tint);
     font-weight: bold;
     text-decoration: none !important;
 }
@@ -431,7 +449,7 @@ button, input, select, textarea {
     font-weight: 750;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--text-muted);
+    color: var(--brand-accent);
     display: inline-block;
     margin-bottom: 10px;
 }
@@ -476,7 +494,7 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-    border-bottom-color: var(--text-primary) !important;
+    border-bottom-color: var(--brand-primary) !important;
 }
 
 small {
@@ -724,7 +742,7 @@ small {
 .goal-progress-fill,
 .mini-fill {
     height: 100%;
-    background-color: var(--text-primary);
+    background-color: var(--color-good);
     border-radius: 0 !important;
     transition: width 0.3s ease;
 }
@@ -839,7 +857,7 @@ footer {
 .footer-logo {
     font-size: 20px;
     font-weight: 850;
-    color: var(--text-primary);
+    color: var(--brand-primary);
     text-decoration: none !important;
     display: inline-block;
     margin-bottom: 8px;
@@ -1199,5 +1217,72 @@ button,
     margin-right: 6px !important;
     display: inline-block !important;
     vertical-align: middle !important;
+}
+
+/* ==========================================================================
+   ECO COLOUR UTILITIES — Carbon Footprint Semantic Colours
+   ========================================================================== */
+
+/* Emission-level text colours */
+.eco-good  { color: var(--color-good) !important; }
+.eco-warn  { color: var(--color-warn) !important; }
+.eco-bad   { color: var(--color-bad)  !important; }
+.eco-info  { color: var(--color-info) !important; }
+
+/* EcoAI spinner uses brand green */
+.ecoai-spinner {
+    border-top-color: var(--brand-accent) !important;
+}
+
+/* Breakdown tag labels use brand accent */
+.breakdown-tag,
+.stat-label {
+    color: var(--brand-accent) !important;
+}
+
+/* Unlocked achievement badge — forest green */
+.achievement-status.unlocked {
+    background-color: var(--brand-primary) !important;
+    color: #ffffff !important;
+}
+
+/* Activity icon uses brand accent tint background */
+.activity-icon {
+    color: var(--brand-primary);
+}
+
+/* Pillar card border-top accent line on hover */
+.pillar-card:hover::before,
+.step-card:hover::before {
+    content: '';
+    display: block;
+    height: 2px;
+    background-color: var(--brand-accent);
+    margin-bottom: 16px;
+}
+
+/* Source icon on insights page */
+.source-icon {
+    color: var(--brand-primary) !important;
+}
+
+/* Factor value on tracker page */
+.factor-val {
+    color: var(--brand-accent) !important;
+}
+
+/* Hero pills — green-tinted label */
+.hero-pill {
+    color: var(--brand-accent) !important;
+}
+
+/* Section-tinted also picks up the brand tint background via CSS var */
+.section-tinted {
+    background-color: var(--brand-tint) !important;
+}
+
+/* CTA section subtle brand tint top border */
+.cta-section {
+    border-top: 2px solid var(--brand-border) !important;
 }
 

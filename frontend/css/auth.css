@@ -147,7 +147,7 @@
 }
 
 .auth-field input:focus {
-    border-bottom-color: var(--text-primary) !important;
+    border-bottom-color: var(--brand-primary) !important;
 }
 
 .auth-submit-btn {

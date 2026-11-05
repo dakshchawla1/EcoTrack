@@ -7,7 +7,7 @@
 /* Hero Section */
 .hero-section {
     padding: 100px 6% 75px;
-    background-color: var(--bg-canvas);
+    background: linear-gradient(160deg, var(--bg-canvas) 55%, var(--brand-tint) 100%);
 }
 
 .hero-container {
@@ -94,7 +94,7 @@
 }
 
 .section-tinted {
-    background-color: var(--bg-canvas);
+    background-color: var(--brand-tint);
     border-top: 1px solid var(--border-subtle);
     border-bottom: 1px solid var(--border-subtle);
 }
@@ -144,7 +144,7 @@
 .pillar-number {
     font-size: 14px;
     font-weight: bold;
-    color: var(--text-muted);
+    color: var(--brand-accent);
     margin-bottom: 14px;
     display: block;
     letter-spacing: 0.1em;
@@ -186,7 +186,7 @@
     font-weight: bold;
     padding: 0;
     background: transparent !important;
-    color: var(--text-muted);
+    color: var(--brand-accent);
     margin-bottom: 14px;
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -227,7 +227,7 @@
 .cat-tag {
     font-size: 12px;
     font-weight: bold;
-    color: var(--text-muted);
+    color: var(--brand-accent);
     text-transform: uppercase;
     letter-spacing: 0.08em;
     margin-bottom: 8px;

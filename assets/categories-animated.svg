@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="100%" height="auto">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2918" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#07170c" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="glow-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <style>
+      @keyframes float-card {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes bar-fill {
+        0%, 100% { width: 30px; }
+        50% { width: 140px; }
+      }
+      .card-1 { animation: float-card 4s ease-in-out infinite; animation-delay: 0s; }
+      .card-2 { animation: float-card 4s ease-in-out infinite; animation-delay: 1s; }
+      .card-3 { animation: float-card 4s ease-in-out infinite; animation-delay: 2s; }
+      .card-4 { animation: float-card 4s ease-in-out infinite; animation-delay: 3s; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Transport -->
+  <g class="card-1" transform="translate(10, 10)">
+    <rect width="230" height="170" rx="16" fill="url(#card-bg)" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.4" />
+    <circle cx="45" cy="45" r="22" fill="#047857" fill-opacity="0.3" stroke="#34d399" stroke-width="1" />
+    <text x="45" y="52" text-anchor="middle" font-size="20">🚗</text>
+    <text x="78" y="42" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#ecfdf5">Transport</text>
+    <text x="78" y="58" font-family="-apple-system, sans-serif" font-size="11" fill="#6ee7b7">Commute & Travel</text>
+    <text x="24" y="98" font-family="-apple-system, sans-serif" font-size="12" fill="#a7f3d0">Factor:</text>
+    <text x="24" y="118" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#34d399">~0.19 kg CO₂/km</text>
+    <rect x="24" y="136" width="182" height="6" rx="3" fill="#064e3b" />
+    <rect x="24" y="136" width="135" height="6" rx="3" fill="url(#glow-green)">
+      <animate attributeName="width" values="60;140;60" dur="4s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Card 2: Electricity -->
+  <g class="card-2" transform="translate(255, 10)">
+    <rect width="230" height="170" rx="16" fill="url(#card-bg)" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.4" />
+    <circle cx="45" cy="45" r="22" fill="#047857" fill-opacity="0.3" stroke="#34d399" stroke-width="1" />
+    <text x="45" y="52" text-anchor="middle" font-size="20">⚡</text>
+    <text x="78" y="42" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#ecfdf5">Electricity</text>
+    <text x="78" y="58" font-family="-apple-system, sans-serif" font-size="11" fill="#6ee7b7">Home Grid Power</text>
+    <text x="24" y="98" font-family="-apple-system, sans-serif" font-size="12" fill="#a7f3d0">Factor:</text>
+    <text x="24" y="118" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#34d399">~0.82 kg CO₂/kWh</text>
+    <rect x="24" y="136" width="182" height="6" rx="3" fill="#064e3b" />
+    <rect x="24" y="136" width="110" height="6" rx="3" fill="url(#glow-green)">
+      <animate attributeName="width" values="110;165;110" dur="4s" repeatCount="indefinite" begin="1s" />
+    </rect>
+  </g>
+
+  <!-- Card 3: Food & Diet -->
+  <g class="card-3" transform="translate(500, 10)">
+    <rect width="230" height="170" rx="16" fill="url(#card-bg)" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.4" />
+    <circle cx="45" cy="45" r="22" fill="#047857" fill-opacity="0.3" stroke="#34d399" stroke-width="1" />
+    <text x="45" y="52" text-anchor="middle" font-size="20">🥗</text>
+    <text x="78" y="42" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#ecfdf5">Food & Diet</text>
+    <text x="78" y="58" font-family="-apple-system, sans-serif" font-size="11" fill="#6ee7b7">Meals & Nutrition</text>
+    <text x="24" y="98" font-family="-apple-system, sans-serif" font-size="12" fill="#a7f3d0">Factor:</text>
+    <text x="24" y="118" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#34d399">1.5 - 7.2 kg CO₂</text>
+    <rect x="24" y="136" width="182" height="6" rx="3" fill="#064e3b" />
+    <rect x="24" y="136" width="90" height="6" rx="3" fill="url(#glow-green)">
+      <animate attributeName="width" values="70;130;70" dur="4s" repeatCount="indefinite" begin="2s" />
+    </rect>
+  </g>
+
+  <!-- Card 4: Shopping -->
+  <g class="card-4" transform="translate(745, 10)">
+    <rect width="230" height="170" rx="16" fill="url(#card-bg)" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.4" />
+    <circle cx="45" cy="45" r="22" fill="#047857" fill-opacity="0.3" stroke="#34d399" stroke-width="1" />
+    <text x="45" y="52" text-anchor="middle" font-size="20">🛍️</text>
+    <text x="78" y="42" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" fill="#ecfdf5">Shopping</text>
+    <text x="78" y="58" font-family="-apple-system, sans-serif" font-size="11" fill="#6ee7b7">Goods & Apparel</text>
+    <text x="24" y="98" font-family="-apple-system, sans-serif" font-size="12" fill="#a7f3d0">Factor:</text>
+    <text x="24" y="118" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" fill="#34d399">Embodied Life Cycle</text>
+    <rect x="24" y="136" width="182" height="6" rx="3" fill="#064e3b" />
+    <rect x="24" y="136" width="75" height="6" rx="3" fill="url(#glow-green)">
+      <animate attributeName="width" values="40;110;40" dur="4s" repeatCount="indefinite" begin="3s" />
+    </rect>
+  </g>
+</svg>

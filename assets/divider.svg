@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="100%" height="40">
+  <defs>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
+      <stop offset="20%" stop-color="#10b981" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1" />
+      <stop offset="80%" stop-color="#059669" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="wave-glow" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      @keyframes wave-move {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-500px); }
+      }
+      @keyframes pulse-dot {
+        0%, 100% { r: 3; opacity: 0.6; }
+        50% { r: 5; opacity: 1; }
+      }
+      .animated-wave {
+        animation: wave-move 12s linear infinite;
+      }
+      .center-dot {
+        animation: pulse-dot 2.5s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Base Line -->
+  <line x1="50" y1="20" x2="950" y2="20" stroke="url(#wave-grad)" stroke-width="1.5" stroke-dasharray="8 4" stroke-opacity="0.5" />
+
+  <!-- Animated Glowing Sine Wave -->
+  <g filter="url(#wave-glow)">
+    <path class="animated-wave" d="M 0 20 Q 125 10, 250 20 T 500 20 T 750 20 T 1000 20 T 1250 20 T 1500 20" fill="none" stroke="url(#wave-grad)" stroke-width="2" />
+  </g>
+
+  <!-- Center Pulse Accent -->
+  <circle cx="500" cy="20" r="4" fill="#34d399" class="center-dot" filter="url(#wave-glow)" />
+</svg>
