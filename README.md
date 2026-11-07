@@ -44,7 +44,7 @@
 - [🏛️ System Architecture](#️-system-architecture)
 - [⚡ Quickstart & Local Setup](#-quickstart--local-setup)
 - [📁 Project Hierarchy](#-project-hierarchy)
-- [👥 Contributors & Academic Context](#-contributors--academic-context)
+- [👤 Author & Project Info](#-author--project-info)
 
 <p align="center">
   <img src="assets/divider.svg" alt="Animated Wave Divider" width="100%" />
@@ -304,32 +304,19 @@ EcoTrack/
   <img src="assets/divider.svg" alt="Animated Wave Divider" width="100%" />
 </p>
 
-## 👥 Contributors & Academic Context
+## 👤 Author & Project Info
 
-This project was engineered and deployed as part of the academic curriculum for **Group No. 14**:
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/dakshchawla1.png" width="90" style="border-radius:50%" alt="Daksh Chawla" />
-      <br />
-      <b>Daksh Chawla</b>
-      <br />
-      <code>A2305224177</code>
-      <br />
-      <i>Lead Full-Stack Developer & UI Designer</i>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github.com/identicons/kumararpit.png" width="90" style="border-radius:50%" alt="Kumar Arpit" />
-      <br />
-      <b>Kumar Arpit</b>
-      <br />
-      <code>A2305224153</code>
-      <br />
-      <i>Project Research & Methodology</i>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/dakshchawla1">
+    <img src="https://github.com/dakshchawla1.png" width="96" style="border-radius:50%" alt="Daksh Chawla" />
+  </a>
+  <br />
+  <b>Daksh Chawla</b>
+  <br />
+  <code>A2305224177</code>
+  <br />
+  <i>Lead Full-Stack Developer & Designer</i>
+</p>
 
 <p align="center">
   <b>Live Deployment:</b> <a href="https://ecotrack-xi-one.vercel.app">https://ecotrack-xi-one.vercel.app</a>
